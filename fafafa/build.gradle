@@ -1,0 +1,80 @@
+apply plugin: 'com.android.application'
+
+android {
+    compileSdkVersion 30
+    buildToolsVersion "30.0.3"
+
+    defaultConfig {
+
+        applicationId "com.bk.wzrjcsdrz.android"
+        minSdkVersion 23
+        targetSdkVersion 30
+        versionCode 108
+        versionName "1.0.8"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    signingConfigs {
+        debug {
+            storeFile file('jiyoukey')
+            storePassword "123456"
+            keyAlias 'jiyou'
+            keyPassword "123456"
+        }
+        release {
+            storeFile file('jiyoukey')
+            storePassword "123456"
+            keyAlias 'jiyou'
+            keyPassword "123456"
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    ndkVersion '21.1.6352462'
+
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation 'androidx.appcompat:appcompat:1.2.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.0.4'
+    implementation files('libs\\tbs_sdk_thirdapp_v4.3.0.386_44286.jar')
+    testImplementation 'junit:junit:4.12'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.2'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.3.0'
+    implementation 'com.tencent.bugly:crashreport:3.2.422' //其中latest.release指代最新Bugly SDK版本号，也可以指定明确的版本号，例如2.1.9
+    implementation 'com.tencent.bugly:nativecrashreport:3.7.5' //其中latest.release指代最新Bugly NDK版本号，也可以指定明确的版本号，例如3.0
+    implementation 'de.hdodenhof:circleimageview:3.1.0'
+//    implementation project(path: ':libCalculator')
+    implementation 'ren.yale.android:cachewebviewlib:2.2.1'
+    implementation 'com.squareup.okhttp3:okhttp:3.10.0'
+    implementation 'com.squareup.okhttp3:logging-interceptor:3.10.0'
+
+    implementation 'com.zhihu.android:matisse:0.5.3-beta3'
+    implementation 'com.github.bumptech.glide:glide:4.12.0'
+    implementation 'com.github.Hitomis:transferee:1.6.1'
+    // 添加 Glide 图片加载器
+    implementation 'com.github.Hitomis.transferee:GlideImageLoader:1.6.1'
+    implementation 'com.gyf.immersionbar:immersionbar:2.3.3'
+    implementation project(path: ':basicLib')
+
+    implementation("com.github.lzyzsd:jsbridge:1.0.4")
+    implementation("com.smallbuer:jsbridge:1.0.7")
+
+    //以下3个 下拉刷新和加载更多依赖
+    implementation 'com.scwang.smart:refresh-layout-kernel:2.0.1'
+    //核心必须依赖
+    implementation 'com.scwang.smart:refresh-header-classics:2.0.1'
+    //经典刷新头
+    implementation 'com.scwang.smart:refresh-footer-classics:2.0.1'
+    implementation  'com.scwang.smart:refresh-footer-ball:2.0.1'
+}

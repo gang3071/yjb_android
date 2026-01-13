@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!--    <color name="colorPrimary">#3390D2</color>-->
+<!--    <color name="colorPrimaryDark">#3390D2</color>-->
+<!--    <color name="colorAccent">#3390D2</color>-->
+<!--    <color name="colorAccent1">#FF79BC</color>-->
+
+<!--    <color name="white">#FFFFFF</color>-->
+<!--    <color name="black">#000000</color>-->
+<!--    <color name="white_1">#F8F8F8</color>-->
+
+<!--    <color name="curr_color">#3390D2</color>-->
+
+    <color name="colorPrimary">#420c6B</color>
+    <color name="colorPrimaryDark">#FFFFFF</color>
+    <color name="colorAccent">#eeba16</color>
+    <color name="colorAccent1">#eeba16</color>
+    <color name="colorAccent2">#eeba16</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="white_1">#EEEEEE</color>
+    <color name="white_2">#CCCCCC</color>
+
+    <color name="curr_color">#FFFFFF</color>
+
+</resources>

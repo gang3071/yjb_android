@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:background="@drawable/bg_ripple1"
+    android:orientation="horizontal">
+
+    <com.bk.wzrjcsdrz.android.CircleImageView
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/show_ivvv"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:layout_marginLeft="10dp"
+        app:es_shape_type="rectangle"
+        app:ease_border_color="@color/black"
+        app:ease_border_width="0dp"
+        app:ease_radius="20dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/bg_ripple1"
+        app:civ_border_color="#CCCCCC"/>
+    <TextView
+        android:id="@+id/show_tvv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:textSize="14sp"
+        android:textColor="@color/black" />
+
+</LinearLayout>
